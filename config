@@ -1,0 +1,66 @@
+# ~/.config/ghostty/config
+# Ported from .wezterm.lua
+
+# --- Theme ------------------------------------------------------------------
+# VS Code Dark+ ships with Ghostty as "Dark+" (same upstream source Gogh used).
+# Verify with: ghostty +list-themes | grep -i dark
+# "Dark Modern" is the newer VS Code default if you prefer that one.
+theme = VSCode Dark Soft
+
+# --- Font -------------------------------------------------------------------
+font-family = SF Mono Powerline
+font-size = 12
+font-style = Medium
+font-style-bold = Heavy
+font-style-italic = Medium Italic
+font-style-bold-italic = Heavy Italic
+adjust-cell-height = 10%
+
+# --- Window -----------------------------------------------------------------
+# Tabs live in the titlebar and the titlebar takes the theme background
+# automatically — this replaces the whole window_frame + colors.tab_bar block.
+macos-titlebar-style = transparent
+window-decoration = true
+
+window-padding-x = 16
+window-padding-y = 8
+
+background-opacity = 1
+background-blur = 20
+
+# --- Cursor -----------------------------------------------------------------
+cursor-style-blink = false
+
+# --- Keybinds ---------------------------------------------------------------
+# ctrl+a as leader. Ghostty waits indefinitely for the second key; there is no
+# equivalent to timeout_milliseconds.
+# wezterm SplitHorizontal => pane to the right, SplitVertical => pane below.
+keybind = ctrl+a>v=new_split:right
+keybind = ctrl+a>h=new_split:down
+
+# ctrl+a ctrl+a sends a literal ctrl+a through (useful if tmux/readline wants it)
+keybind = ctrl+a>ctrl+a=text:\x01
+
+# note the direction names: top/bottom, not up/down
+keybind = ctrl+a>left=goto_split:left
+keybind = ctrl+a>right=goto_split:right
+keybind = ctrl+a>up=goto_split:top
+keybind = ctrl+a>down=goto_split:bottom
+
+keybind = shift+enter=text:\x1b\r
+
+
+window-save-state = always
+cursor-style = block
+shell-integration-features = no-cursor
+
+
+
+keybind = ctrl+a>t=new_tab
+
+keybind = ctrl+a>l=new_split:left
+keybind = ctrl+a>r=new_split:right
+keybind = ctrl+a>u=new_split:up
+keybind = ctrl+a>d=new_split:down
+
+keybind = ctrl+a>q=close_surface
