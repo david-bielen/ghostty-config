@@ -1,12 +1,12 @@
 # ghostty config
 
-My [Ghostty](https://ghostty.org) terminal config, with a custom
-`VSCode Dark Soft` color theme.
+My [Ghostty](https://ghostty.org) terminal config, using the built-in
+`Dark Modern` theme (VS Code's terminal colors).
 
 | File | Description |
 |---|---|
-| `config` | Font, window, cursor and `ctrl+a` split/tab keybinds |
-| `themes/VSCode Dark Soft` | VS Code Dark+ *editor* syntax colors as the ANSI palette (softer than VS Code's terminal palette) |
+| `config` | `Dark Modern` theme, font, window, cursor and `ctrl+a` split/tab keybinds |
+| `themes/VSCode Dark Soft` | Optional: VS Code Dark+ *editor* syntax colors as the ANSI palette (softer). Enable with `theme = VSCode Dark Soft` in `config` |
 
 Pairs with my oh-my-posh theme:
 [oh-my-posh-config](https://github.com/david-bielen/oh-my-posh-config).

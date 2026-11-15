@@ -5,7 +5,7 @@
 # VS Code Dark+ ships with Ghostty as "Dark+" (same upstream source Gogh used).
 # Verify with: ghostty +list-themes | grep -i dark
 # "Dark Modern" is the newer VS Code default if you prefer that one.
-theme = VSCode Dark Soft
+theme = Dark Modern
 
 # --- Font -------------------------------------------------------------------
 font-family = SF Mono Powerline
