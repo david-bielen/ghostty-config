@@ -2,10 +2,10 @@
 # Ported from .wezterm.lua
 
 # --- Theme ------------------------------------------------------------------
-# VS Code Dark+ ships with Ghostty as "Dark+" (same upstream source Gogh used).
-# Verify with: ghostty +list-themes | grep -i dark
-# "Dark Modern" is the newer VS Code default if you prefer that one.
-theme = Dark Modern
+# Matches wezterm's "Vs Code Dark+ (Gogh)" scheme, exported to
+# themes/VSCode Dark Plus Gogh (Ghostty's built-in Dark+ is a
+# different palette).
+theme = VSCode Dark Plus Gogh
 
 # --- Font -------------------------------------------------------------------
 font-family = SF Mono Powerline
