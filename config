@@ -5,15 +5,19 @@
 # Matches wezterm's "Vs Code Dark+ (Gogh)" scheme, exported to
 # themes/VSCode Dark Plus Gogh (Ghostty's built-in Dark+ is a
 # different palette).
-theme = VSCode Dark Plus Gogh
+#theme = VSCode Dark Plus Gogh
+theme = TokyoNight Night
+# wezterm's default bold_brightens_ansi_colors: bold text uses the bright
+# palette (eza's bold yellow/blue columns render darker orange/blue).
+bold-color = bright
 
 # --- Font -------------------------------------------------------------------
 font-family = SF Mono Powerline
 font-size = 12
 font-style = Medium
-font-style-bold = Heavy
+font-style-bold = Semibold
 font-style-italic = Medium Italic
-font-style-bold-italic = Heavy Italic
+font-style-bold-italic = Semibold Italic
 adjust-cell-height = 10%
 
 # --- Window -----------------------------------------------------------------
@@ -46,6 +50,12 @@ keybind = ctrl+a>left=goto_split:left
 keybind = ctrl+a>right=goto_split:right
 keybind = ctrl+a>up=goto_split:top
 keybind = ctrl+a>down=goto_split:bottom
+
+# same, without the leader
+keybind = ctrl+shift+left=goto_split:left
+keybind = ctrl+shift+right=goto_split:right
+keybind = ctrl+shift+up=goto_split:top
+keybind = ctrl+shift+down=goto_split:bottom
 
 keybind = shift+enter=text:\x1b\r
 
