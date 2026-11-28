@@ -59,6 +59,13 @@ keybind = ctrl+shift+down=goto_split:bottom
 keybind = ctrl+shift+h=new_split:down
 keybind = ctrl+shift+v=new_split:right
 
+# resize panes with cmd+shift+arrow (default is cmd+ctrl+arrow, still active).
+# overrides the default cmd+shift+up/down jump_to_prompt.
+keybind = super+shift+left=resize_split:left,10
+keybind = super+shift+right=resize_split:right,10
+keybind = super+shift+up=resize_split:up,10
+keybind = super+shift+down=resize_split:down,10
+
 keybind = shift+enter=text:\x1b\r
 
 
